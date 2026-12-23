@@ -1,6 +1,6 @@
 # The best github repo out there
 This is readme
-The best ways are
+The best ways are -
 -eat
 -sleep
 -code
